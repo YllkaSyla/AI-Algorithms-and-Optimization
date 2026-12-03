@@ -1,0 +1,799 @@
+{
+  "name": "sample_instance",
+  "tables": 10,
+  "capacity": 10,
+  "max_gender_difference": 3,
+  "guests": [
+    {
+      "id": "G001",
+      "name": "Guest 1",
+      "gender": "F"
+    },
+    {
+      "id": "G002",
+      "name": "Guest 2",
+      "gender": "M"
+    },
+    {
+      "id": "G003",
+      "name": "Guest 3",
+      "gender": "F"
+    },
+    {
+      "id": "G004",
+      "name": "Guest 4",
+      "gender": "F"
+    },
+    {
+      "id": "G005",
+      "name": "Guest 5",
+      "gender": "F"
+    },
+    {
+      "id": "G006",
+      "name": "Guest 6",
+      "gender": "M"
+    },
+    {
+      "id": "G007",
+      "name": "Guest 7",
+      "gender": "M"
+    },
+    {
+      "id": "G008",
+      "name": "Guest 8",
+      "gender": "M"
+    },
+    {
+      "id": "G009",
+      "name": "Guest 9",
+      "gender": "M"
+    },
+    {
+      "id": "G010",
+      "name": "Guest 10",
+      "gender": "M"
+    },
+    {
+      "id": "G011",
+      "name": "Guest 11",
+      "gender": "M"
+    },
+    {
+      "id": "G012",
+      "name": "Guest 12",
+      "gender": "F"
+    },
+    {
+      "id": "G013",
+      "name": "Guest 13",
+      "gender": "M"
+    },
+    {
+      "id": "G014",
+      "name": "Guest 14",
+      "gender": "M"
+    },
+    {
+      "id": "G015",
+      "name": "Guest 15",
+      "gender": "M"
+    },
+    {
+      "id": "G016",
+      "name": "Guest 16",
+      "gender": "F"
+    },
+    {
+      "id": "G017",
+      "name": "Guest 17",
+      "gender": "M"
+    },
+    {
+      "id": "G018",
+      "name": "Guest 18",
+      "gender": "M"
+    },
+    {
+      "id": "G019",
+      "name": "Guest 19",
+      "gender": "F"
+    },
+    {
+      "id": "G020",
+      "name": "Guest 20",
+      "gender": "M"
+    },
+    {
+      "id": "G021",
+      "name": "Guest 21",
+      "gender": "F"
+    },
+    {
+      "id": "G022",
+      "name": "Guest 22",
+      "gender": "F"
+    },
+    {
+      "id": "G023",
+      "name": "Guest 23",
+      "gender": "F"
+    },
+    {
+      "id": "G024",
+      "name": "Guest 24",
+      "gender": "M"
+    },
+    {
+      "id": "G025",
+      "name": "Guest 25",
+      "gender": "F"
+    },
+    {
+      "id": "G026",
+      "name": "Guest 26",
+      "gender": "F"
+    },
+    {
+      "id": "G027",
+      "name": "Guest 27",
+      "gender": "F"
+    },
+    {
+      "id": "G028",
+      "name": "Guest 28",
+      "gender": "F"
+    },
+    {
+      "id": "G029",
+      "name": "Guest 29",
+      "gender": "F"
+    },
+    {
+      "id": "G030",
+      "name": "Guest 30",
+      "gender": "M"
+    },
+    {
+      "id": "G031",
+      "name": "Guest 31",
+      "gender": "M"
+    },
+    {
+      "id": "G032",
+      "name": "Guest 32",
+      "gender": "F"
+    },
+    {
+      "id": "G033",
+      "name": "Guest 33",
+      "gender": "F"
+    },
+    {
+      "id": "G034",
+      "name": "Guest 34",
+      "gender": "F"
+    },
+    {
+      "id": "G035",
+      "name": "Guest 35",
+      "gender": "F"
+    },
+    {
+      "id": "G036",
+      "name": "Guest 36",
+      "gender": "M"
+    },
+    {
+      "id": "G037",
+      "name": "Guest 37",
+      "gender": "M"
+    },
+    {
+      "id": "G038",
+      "name": "Guest 38",
+      "gender": "F"
+    },
+    {
+      "id": "G039",
+      "name": "Guest 39",
+      "gender": "F"
+    },
+    {
+      "id": "G040",
+      "name": "Guest 40",
+      "gender": "F"
+    },
+    {
+      "id": "G041",
+      "name": "Guest 41",
+      "gender": "F"
+    },
+    {
+      "id": "G042",
+      "name": "Guest 42",
+      "gender": "M"
+    },
+    {
+      "id": "G043",
+      "name": "Guest 43",
+      "gender": "M"
+    },
+    {
+      "id": "G044",
+      "name": "Guest 44",
+      "gender": "M"
+    },
+    {
+      "id": "G045",
+      "name": "Guest 45",
+      "gender": "M"
+    },
+    {
+      "id": "G046",
+      "name": "Guest 46",
+      "gender": "F"
+    },
+    {
+      "id": "G047",
+      "name": "Guest 47",
+      "gender": "M"
+    },
+    {
+      "id": "G048",
+      "name": "Guest 48",
+      "gender": "F"
+    },
+    {
+      "id": "G049",
+      "name": "Guest 49",
+      "gender": "M"
+    },
+    {
+      "id": "G050",
+      "name": "Guest 50",
+      "gender": "M"
+    },
+    {
+      "id": "G051",
+      "name": "Guest 51",
+      "gender": "M"
+    },
+    {
+      "id": "G052",
+      "name": "Guest 52",
+      "gender": "M"
+    },
+    {
+      "id": "G053",
+      "name": "Guest 53",
+      "gender": "M"
+    },
+    {
+      "id": "G054",
+      "name": "Guest 54",
+      "gender": "M"
+    },
+    {
+      "id": "G055",
+      "name": "Guest 55",
+      "gender": "M"
+    },
+    {
+      "id": "G056",
+      "name": "Guest 56",
+      "gender": "M"
+    },
+    {
+      "id": "G057",
+      "name": "Guest 57",
+      "gender": "M"
+    },
+    {
+      "id": "G058",
+      "name": "Guest 58",
+      "gender": "F"
+    },
+    {
+      "id": "G059",
+      "name": "Guest 59",
+      "gender": "F"
+    },
+    {
+      "id": "G060",
+      "name": "Guest 60",
+      "gender": "M"
+    },
+    {
+      "id": "G061",
+      "name": "Guest 61",
+      "gender": "F"
+    },
+    {
+      "id": "G062",
+      "name": "Guest 62",
+      "gender": "F"
+    },
+    {
+      "id": "G063",
+      "name": "Guest 63",
+      "gender": "F"
+    },
+    {
+      "id": "G064",
+      "name": "Guest 64",
+      "gender": "M"
+    },
+    {
+      "id": "G065",
+      "name": "Guest 65",
+      "gender": "M"
+    },
+    {
+      "id": "G066",
+      "name": "Guest 66",
+      "gender": "F"
+    },
+    {
+      "id": "G067",
+      "name": "Guest 67",
+      "gender": "M"
+    },
+    {
+      "id": "G068",
+      "name": "Guest 68",
+      "gender": "M"
+    },
+    {
+      "id": "G069",
+      "name": "Guest 69",
+      "gender": "F"
+    },
+    {
+      "id": "G070",
+      "name": "Guest 70",
+      "gender": "F"
+    },
+    {
+      "id": "G071",
+      "name": "Guest 71",
+      "gender": "M"
+    },
+    {
+      "id": "G072",
+      "name": "Guest 72",
+      "gender": "M"
+    },
+    {
+      "id": "G073",
+      "name": "Guest 73",
+      "gender": "F"
+    },
+    {
+      "id": "G074",
+      "name": "Guest 74",
+      "gender": "F"
+    },
+    {
+      "id": "G075",
+      "name": "Guest 75",
+      "gender": "M"
+    },
+    {
+      "id": "G076",
+      "name": "Guest 76",
+      "gender": "F"
+    },
+    {
+      "id": "G077",
+      "name": "Guest 77",
+      "gender": "F"
+    },
+    {
+      "id": "G078",
+      "name": "Guest 78",
+      "gender": "M"
+    },
+    {
+      "id": "G079",
+      "name": "Guest 79",
+      "gender": "M"
+    },
+    {
+      "id": "G080",
+      "name": "Guest 80",
+      "gender": "M"
+    },
+    {
+      "id": "G081",
+      "name": "Guest 81",
+      "gender": "M"
+    },
+    {
+      "id": "G082",
+      "name": "Guest 82",
+      "gender": "F"
+    },
+    {
+      "id": "G083",
+      "name": "Guest 83",
+      "gender": "F"
+    },
+    {
+      "id": "G084",
+      "name": "Guest 84",
+      "gender": "F"
+    },
+    {
+      "id": "G085",
+      "name": "Guest 85",
+      "gender": "M"
+    },
+    {
+      "id": "G086",
+      "name": "Guest 86",
+      "gender": "M"
+    },
+    {
+      "id": "G087",
+      "name": "Guest 87",
+      "gender": "M"
+    },
+    {
+      "id": "G088",
+      "name": "Guest 88",
+      "gender": "F"
+    },
+    {
+      "id": "G089",
+      "name": "Guest 89",
+      "gender": "M"
+    },
+    {
+      "id": "G090",
+      "name": "Guest 90",
+      "gender": "M"
+    },
+    {
+      "id": "G091",
+      "name": "Guest 91",
+      "gender": "F"
+    },
+    {
+      "id": "G092",
+      "name": "Guest 92",
+      "gender": "M"
+    },
+    {
+      "id": "G093",
+      "name": "Guest 93",
+      "gender": "M"
+    },
+    {
+      "id": "G094",
+      "name": "Guest 94",
+      "gender": "F"
+    },
+    {
+      "id": "G095",
+      "name": "Guest 95",
+      "gender": "F"
+    },
+    {
+      "id": "G096",
+      "name": "Guest 96",
+      "gender": "F"
+    },
+    {
+      "id": "G097",
+      "name": "Guest 97",
+      "gender": "M"
+    },
+    {
+      "id": "G098",
+      "name": "Guest 98",
+      "gender": "F"
+    },
+    {
+      "id": "G099",
+      "name": "Guest 99",
+      "gender": "M"
+    },
+    {
+      "id": "G100",
+      "name": "Guest 100",
+      "gender": "F"
+    }
+  ],
+  "incompatible": [
+    [
+      "G028",
+      "G046"
+    ],
+    [
+      "G024",
+      "G037"
+    ],
+    [
+      "G042",
+      "G083"
+    ],
+    [
+      "G043",
+      "G076"
+    ],
+    [
+      "G009",
+      "G037"
+    ],
+    [
+      "G021",
+      "G098"
+    ],
+    [
+      "G048",
+      "G086"
+    ],
+    [
+      "G064",
+      "G074"
+    ],
+    [
+      "G064",
+      "G068"
+    ],
+    [
+      "G051",
+      "G066"
+    ],
+    [
+      "G055",
+      "G070"
+    ],
+    [
+      "G057",
+      "G097"
+    ],
+    [
+      "G032",
+      "G097"
+    ],
+    [
+      "G009",
+      "G076"
+    ],
+    [
+      "G021",
+      "G042"
+    ],
+    [
+      "G003",
+      "G023"
+    ],
+    [
+      "G038",
+      "G074"
+    ],
+    [
+      "G020",
+      "G069"
+    ],
+    [
+      "G047",
+      "G085"
+    ],
+    [
+      "G005",
+      "G021"
+    ],
+    [
+      "G043",
+      "G051"
+    ],
+    [
+      "G001",
+      "G039"
+    ],
+    [
+      "G024",
+      "G095"
+    ],
+    [
+      "G091",
+      "G093"
+    ],
+    [
+      "G016",
+      "G083"
+    ],
+    [
+      "G017",
+      "G061"
+    ],
+    [
+      "G038",
+      "G051"
+    ],
+    [
+      "G013",
+      "G077"
+    ],
+    [
+      "G049",
+      "G081"
+    ],
+    [
+      "G029",
+      "G049"
+    ],
+    [
+      "G004",
+      "G046"
+    ],
+    [
+      "G024",
+      "G047"
+    ],
+    [
+      "G022",
+      "G053"
+    ],
+    [
+      "G017",
+      "G097"
+    ],
+    [
+      "G034",
+      "G053"
+    ],
+    [
+      "G063",
+      "G081"
+    ],
+    [
+      "G015",
+      "G020"
+    ],
+    [
+      "G005",
+      "G052"
+    ],
+    [
+      "G004",
+      "G097"
+    ],
+    [
+      "G006",
+      "G096"
+    ],
+    [
+      "G017",
+      "G091"
+    ],
+    [
+      "G049",
+      "G079"
+    ],
+    [
+      "G003",
+      "G098"
+    ],
+    [
+      "G050",
+      "G061"
+    ],
+    [
+      "G024",
+      "G041"
+    ],
+    [
+      "G010",
+      "G097"
+    ],
+    [
+      "G026",
+      "G043"
+    ],
+    [
+      "G003",
+      "G031"
+    ],
+    [
+      "G028",
+      "G069"
+    ],
+    [
+      "G004",
+      "G038"
+    ],
+    [
+      "G008",
+      "G084"
+    ],
+    [
+      "G063",
+      "G084"
+    ],
+    [
+      "G031",
+      "G060"
+    ],
+    [
+      "G075",
+      "G084"
+    ],
+    [
+      "G016",
+      "G093"
+    ],
+    [
+      "G035",
+      "G057"
+    ],
+    [
+      "G007",
+      "G053"
+    ],
+    [
+      "G065",
+      "G087"
+    ],
+    [
+      "G042",
+      "G060"
+    ],
+    [
+      "G026",
+      "G059"
+    ]
+  ],
+  "together": [
+    [
+      "G002",
+      "G051"
+    ],
+    [
+      "G003",
+      "G006",
+      "G063",
+      "G069"
+    ],
+    [
+      "G015",
+      "G024",
+      "G068"
+    ],
+    [
+      "G016",
+      "G055",
+      "G072",
+      "G076"
+    ],
+    [
+      "G049",
+      "G070",
+      "G087"
+    ],
+    [
+      "G010",
+      "G021",
+      "G074"
+    ],
+    [
+      "G028",
+      "G073"
+    ],
+    [
+      "G008",
+      "G052",
+      "G066"
+    ]
+  ],
+  "metadata": {
+    "synthetic": true,
+    "generator": "planted",
+    "seed": 2026,
+    "expected": "SAT",
+    "note": "Synthetic instance generated for testing; not real guest data."
+  }
+}
