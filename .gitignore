@@ -14,3 +14,4 @@ Thumbs.db
 01-blocked-n-queens/results/tables/log_*.txt
 02-sat-guest-seating/results/tables/log_*.txt
 03-killer-sudoku-csp/results/tables/log_*.txt
+04-torso-decompositions/results/tables/log_*.txt

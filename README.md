@@ -7,6 +7,7 @@ Assignments for the course *Artificial Intelligence*.
 | 1 | [Blocked N-Queens](01-blocked-n-queens/) | A* search, three heuristics, a proved admissible heuristic | complete |
 | 2 | [Guest Seating (SAT)](02-sat-guest-seating/) | SAT model, CNF with a Totalizer encoding, PySAT | complete |
 | 3 | [Killer Sudoku (CSP)](03-killer-sudoku-csp/) | backtracking, MRV, Degree, LCV, forward checking, MAC | complete |
+| 4 | [Torso Decompositions (ESA SpOC-3)](04-torso-decompositions/) | HC, random-restart HC, simulated annealing, NSGA-II; Pareto front and hypervolume | complete |
 
 ## Requirements
 
