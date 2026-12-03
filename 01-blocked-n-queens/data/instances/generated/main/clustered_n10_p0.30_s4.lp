@@ -1,0 +1,32 @@
+% instance: clustered_n10_p0.30_s4
+num(1). num(2). num(3). num(4). num(5). num(6). num(7). num(8). num(9). num(10).
+block(2,4).
+block(3,4).
+block(3,7).
+block(4,3).
+block(4,7).
+block(4,8).
+block(4,9).
+block(5,2).
+block(5,3).
+block(5,4).
+block(5,7).
+block(5,8).
+block(5,9).
+block(6,2).
+block(6,3).
+block(6,4).
+block(6,5).
+block(7,2).
+block(7,3).
+block(7,4).
+block(8,3).
+block(8,4).
+block(8,5).
+block(9,4).
+block(9,5).
+block(9,6).
+block(10,4).
+block(10,5).
+block(10,6).
+block(10,7).

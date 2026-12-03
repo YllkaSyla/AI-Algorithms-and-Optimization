@@ -1,0 +1,31 @@
+% instance: uniform_n24_p0.05_s1
+num(1). num(2). num(3). num(4). num(5). num(6). num(7). num(8). num(9). num(10). num(11). num(12). num(13). num(14). num(15). num(16). num(17). num(18). num(19). num(20). num(21). num(22). num(23). num(24).
+block(1,10).
+block(1,16).
+block(1,22).
+block(1,24).
+block(3,13).
+block(3,20).
+block(4,2).
+block(4,9).
+block(4,16).
+block(4,18).
+block(5,18).
+block(6,1).
+block(6,6).
+block(7,21).
+block(9,16).
+block(9,21).
+block(10,4).
+block(12,16).
+block(15,4).
+block(16,6).
+block(16,10).
+block(17,11).
+block(17,19).
+block(19,5).
+block(19,12).
+block(20,2).
+block(20,8).
+block(20,18).
+block(22,20).

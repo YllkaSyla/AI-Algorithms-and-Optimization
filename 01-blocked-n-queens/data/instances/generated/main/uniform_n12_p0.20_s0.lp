@@ -1,0 +1,31 @@
+% instance: uniform_n12_p0.20_s0
+num(1). num(2). num(3). num(4). num(5). num(6). num(7). num(8). num(9). num(10). num(11). num(12).
+block(1,4).
+block(1,5).
+block(1,8).
+block(3,2).
+block(3,5).
+block(3,6).
+block(3,7).
+block(4,7).
+block(4,12).
+block(5,3).
+block(5,4).
+block(5,8).
+block(6,1).
+block(6,7).
+block(7,12).
+block(8,1).
+block(8,3).
+block(8,12).
+block(9,3).
+block(9,4).
+block(9,9).
+block(10,4).
+block(10,10).
+block(11,1).
+block(11,4).
+block(11,12).
+block(12,1).
+block(12,2).
+block(12,6).

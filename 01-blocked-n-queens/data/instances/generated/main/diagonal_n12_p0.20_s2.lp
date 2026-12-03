@@ -1,0 +1,31 @@
+% instance: diagonal_n12_p0.20_s2
+num(1). num(2). num(3). num(4). num(5). num(6). num(7). num(8). num(9). num(10). num(11). num(12).
+block(1,1).
+block(1,11).
+block(2,1).
+block(3,9).
+block(3,10).
+block(4,3).
+block(4,4).
+block(4,5).
+block(4,8).
+block(5,4).
+block(5,6).
+block(6,6).
+block(6,8).
+block(7,5).
+block(8,7).
+block(8,8).
+block(9,3).
+block(9,8).
+block(9,10).
+block(10,2).
+block(10,3).
+block(10,9).
+block(10,10).
+block(11,3).
+block(11,10).
+block(11,12).
+block(12,1).
+block(12,2).
+block(12,11).

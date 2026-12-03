@@ -1,0 +1,4 @@
+% instance: diagonal_n6_p0.05_s0
+num(1). num(2). num(3). num(4). num(5). num(6).
+block(3,5).
+block(6,6).
